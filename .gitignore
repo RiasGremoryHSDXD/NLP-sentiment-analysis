@@ -1,0 +1,11 @@
+# Model and Checkpoints
+serbisure_sentiment_model/
+temp_eval/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment and Data
+.cache/
+hf_home/
